@@ -1,0 +1,5 @@
+.venv
+CREDENTIALS.h
+.env
+menu.json
+__pycache__
